@@ -1,0 +1,1383 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    box-sizing: border-box;
+}
+   /* navbar */
+.nav {
+    /* background-color: rgba(86, 93, 102, 0.6); */
+    background-color: aliceblue;
+    /* color: black; */
+    width: 100%;
+    opacity: 100px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    padding: 1%;
+    align-items: center;
+    justify-content: space-evenly;
+    z-index: 1;
+    gap: 12%;
+    position: fixed;
+}
+.ul{
+    list-style: none;
+    align-items: flex-end;
+    display: flex;
+    flex-direction: row;
+    font-size: 20px;
+    gap: 22%;
+}
+.ul a{
+    color: inherit;
+    text-decoration: none;
+}
+.nav img{
+    height: 8vh;
+    width: 15%;
+    background: transparent;
+    border-radius: 20px;
+    align-self: center;
+}
+.nav li{
+    /* color: rgba(255,255,255,0.75); */
+    /* color: aliceblue; */
+    transition: all 0.4s;
+    white-space: nowrap;
+}
+.nav li:hover{
+    color: cornflowerblue;
+}
+.c-btn {
+    width: 10%;
+    text-decoration: none;
+    font-weight: bolder;
+    text-align: center;
+    border-radius: 2vh;
+    font-size: 20px;
+    transition: 0.3s;
+    color: cornflowerblue;
+    background-color: white;
+    border: 2px solid cornflowerblue;
+}
+.c-btn:hover {
+    color: aliceblue;
+    background-color: cornflowerblue;
+    text-decoration: none;
+}
+   /*dropdown-navbar */
+.nav-link {
+    padding: 2%;
+    display: flex;
+    align-items: center;
+}
+.dropdown-menu {
+    background: transparent;
+    border: none;
+    box-shadow: 0 4px 4px grey;
+}
+.dropdown-item {
+    color: aliceblue;
+    font-weight: bold;
+}
+.dropdown-item:hover{
+    color: cornflowerblue;
+}
+.dropdown:hover >.dropdown-menu{
+    display: block;
+}
+.dropdown-submenu {
+    position: relative;
+}
+.dropdown-submenu .dropdown-menu {
+    top: 0;
+    left: 100%;
+    display: none;
+}
+.dropdown-submenu:hover >.dropdown-menu {
+    display: block;
+}
+ /* whatsapp-icon */
+.my-icon{
+    color: rgb(92, 230, 92);
+    display: flex;
+    position: fixed;
+    right: 3%;
+    z-index: 1;
+    bottom: 6%;
+}
+.my-icon a{
+    color: inherit;
+}
+  /* footer */
+footer {
+    padding: 1%;
+    text-align: center;
+    background-color: aliceblue;
+    font-weight: bold;
+    width: 100%;
+    opacity: 100px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.ftr-logo{
+    display: flex;
+    margin: 5%;
+    width: 500px;
+}
+.ftr-logo h2{
+    font-size: 40px;
+    font-weight: bolder;
+    margin-left: 1%;
+}
+.ftr-logo img{
+    background: transparent;
+    margin-left: 10%;
+}
+.ftr-icon span{
+    font-size: 23px;
+    font-weight: lighter;
+    font-style: italic;
+    color: rgb(123, 183, 233);
+}
+.footer {
+    display: flex;
+    align-items: center;
+}
+.ftr-2{
+    padding: 1%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 18%;
+    width: 60%;
+}
+.ftr-icon {
+    justify-content: center;
+    width: fit-content;
+}
+.ftr-icon svg{
+    margin: 2%;
+}
+.ftr-icon a{
+    color: inherit;
+}
+.f1 {
+    width: 20%;
+    white-space: nowrap;
+}
+.f1 h3{
+    color: rgb(66, 108, 187);
+    font-weight: bolder;
+}
+.f1 ul{
+    list-style: none;
+    align-content: center;
+}
+.f1 li {
+    line-height: 2.8;
+}
+.f1 a {
+    text-decoration: none;
+    color: inherit;
+}
+.f2 {
+    width: 20%;
+    white-space: nowrap;
+}
+.f2 h3{
+    color: rgb(66, 108, 187);
+    font-weight: bolder;
+}
+.f2 ul {
+    list-style: none;
+    align-content: center;
+    margin: 9%;
+}
+.f2 a {
+    text-decoration: none;
+    color: inherit;
+}
+.f3 {
+    margin-top: 0.1vh;
+    width: 20%;
+    line-height: 1.0;
+    white-space: nowrap;
+}
+.f3 h3{
+    padding-bottom: 10%;
+    color: rgb(66, 108, 187);
+    font-weight: bolder;
+}
+.footer-content {
+    text-align: center;
+}
+  /* Home */
+.Home{
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation-fill-mode: forwards;
+    animation-name: home;
+    animation-duration: 25s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+@keyframes home{
+    0%{background-image: url(images/living\ room.jpg);}
+    32%{background-image: url(images/floor.avif);}
+    48%{background-image: url(images/kitchen.jpg);}
+    64%{background-image: url(images/bathroom.jpg);}
+    85%{background-image: url(images/outdoor.wall.jpg);}
+    100%{background-image: url(images/commercial\ space.jpg);}
+}
+.section-1 {
+    background-color: white;
+    justify-content: center;
+    margin-top: 3%;
+    gap: 2%;
+    display: flex;
+}
+.h-t {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 15vh;
+    font-size: 4vh;
+    background-color: rgba(0,0,0,0.5);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.3s ease;
+}
+.h-1 {
+    overflow: hidden;
+    position: relative;
+}
+.h-1:hover .h-t {
+    transform: scale(1.05);
+    opacity: 1;
+}
+.section-2 {
+    background-color: aliceblue;
+    overflow: hidden;
+    display: flex;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    gap: 5%;
+    padding: 8%;
+}
+.sec-2{
+    margin-left: 6%;
+    position: relative;
+}
+.sec-2 img{
+    transition: 0.3s;
+}
+.sec-2 img:hover{
+    transform: scale(1.03);
+}
+.s-2 {
+    position: absolute;
+    bottom: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: white;
+    padding: 5%;
+    width: 100%;
+}
+.s-2 h2{
+    font-weight: bolder;
+    color: cornflowerblue;
+}
+.s-2 p {
+    color: gray;
+    font-weight: bold;
+}
+.section-3 {
+    align-content: center;
+    text-align: center;
+    background-image: url(images/kitchen.jpg);
+    color: aliceblue;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 70vh;
+    width: 100%;
+}
+.section-3 h2{
+    line-height: 2;
+    padding-top: 5%;
+    font-size: 40px;
+    font-weight: bolder;
+    overflow: hidden;
+    color: aliceblue;
+}
+.sec-3 {
+    padding: 5%;
+    justify-content: center;
+    gap: 5%;
+    display: flex;
+}
+.s-3{
+    display: flex;
+}
+.s-3 h1{
+    font-size: 60px;
+    margin: 5%;
+
+}
+.s-3 p {
+    white-space: nowrap;
+    margin-top: 13%;
+    font-weight: bold;
+}
+.sec-3 svg {
+    color: white;
+}
+.section-4 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    padding: 2%;
+}
+.section-4 h2 {
+    padding-top: 5%;
+    font-weight: bolder;
+    color: cornflowerblue;
+}
+.section-4 p {
+    color: gray;
+    margin: 2%;
+}
+.sec-4 img {
+    box-shadow: 0 4px 4px grey;
+    transition: 0.3s;
+    margin: 1%;
+    border-radius: 12px;
+}
+.sec-4 img:hover{
+    transform: scale(1.05);
+}
+.section-5 {
+    height: 100vh;
+    width: 100%;
+    text-align: center;
+    color: cornflowerblue;
+}
+.section-5 h2 {
+    font-weight: bolder;
+    font-size: 40px;
+}
+.section-5 p {
+    color: grey;
+    font-weight: bold;
+}
+.sec-5{
+    align-content: center;
+    height: 60vh;
+    width: 100%;
+    background-image: url(images/k.floor.jpg);
+}
+.s-5 {
+    /* background-color: rgb(211, 198, 198); */
+    background-color: rgba(119, 124, 131, 0.6);
+    opacity: 100;
+    margin-left: 10%;
+    box-shadow: 0 4px 4px grey;
+    width: 80%;
+    cursor: grab;
+    transition: 0.3s;
+}
+.s-5:hover {
+    transform: scale(1.05);
+}
+.s-5 p {
+    line-height: 2;
+    color: black;
+}
+.p {
+    align-content: center;
+    padding: 2%;
+}
+.p h2{
+    font-size: 35px;
+    color: cornflowerblue;
+    font-weight: bolder;
+}
+.p u{
+    color: black;
+    font-size: 18px;
+}
+.p p {
+    color: darkgrey;
+    font-weight: bold;
+    margin-top: 10%;
+    line-height: 2;
+}
+button {
+    height: 8vh;
+    width: 80%;
+    margin-top: 6%;
+    font-weight: bolder;
+    font-size: 25px;
+    transition: 0.3s;
+    color: cornflowerblue;
+    background-color: white;
+    border-color: cornflowerblue;
+}
+button:hover {
+    color: aliceblue;
+    background-color: cornflowerblue;
+}
+.cera{
+    margin-top: 2%;
+    background-color: rgba(19,22,26,0.3);
+    opacity: 100%;
+    padding: 5%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    font-style: italic;
+    color: cornflowerblue;
+    text-align: center;
+}
+.cera h2{
+    font-weight: bolder;
+}
+.cera p {
+    color: aliceblue;
+    font-size: 20px;
+}
+  /* Gallery */
+.gallery {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation-name: gallery;
+    animation-duration: 25s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+@keyframes gallery {
+    0%{background-image: url(G.images/gallery.jpg);}
+    30%{background-image: url(G.images/gallery-1.jpg);}
+    55%{background-image: url(G.images/g-2.jpg);}
+    80%{background-image: url(G.images/g-3.jpg);}
+    100%{background-image: url(G.images/g-4.jpg);}
+}
+.g-sec {
+    text-align: center;
+    color: rgb(66, 108, 187);
+    background-color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.g-sec h1 {
+    padding-top: 2%;
+    font-weight: bolder;
+    font-size: 10vh;
+}
+.g-sec img {
+    margin: 1%;
+    border-radius: 2vh;
+    box-shadow: 0 4px 4px grey;
+    transition: 0.3s;
+}
+.g-sec img:hover {
+    transform: scale(1.05);
+}
+.g-sec p {
+    color: gray;
+    font-weight: bold;
+}
+.g-p {
+    background-color: aliceblue;
+}
+.g-p h2 {
+    font-weight: bold;
+    color: cornflowerblue;
+    padding-top: 4%;
+    font-size: 8vh;
+}
+.g-p p {
+    font-weight: lighter;
+}
+  /* Products */
+.product {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation-name: products;
+    animation-duration: 25s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+@keyframes products {
+    0%{background-image: url(images/germ\ free.jpeg);}
+    30%{background-image: url(images/b.wall.jpg);}
+    55%{background-image: url(images/tac.jpeg);}
+    80%{background-image: url(images/cool\ roof.jpeg);}
+    100%{background-image: url(images/bed.floor.jpg);}
+}
+.container{
+    width: 60%;
+    background-color: rgba(19,22,26,0.6);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    opacity: 100px;
+    padding: 2%;
+    color: aliceblue;
+    text-align: center;
+    margin-bottom: 6%;
+    border-radius: 15px;
+}
+.container h1{
+    font-weight: bolder;
+    color: cornflowerblue;
+    text-align: center;
+}
+.container span{
+    font-style: italic;
+}
+  /* germ-free */
+.germ-free {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-image: url(P.images/germ-back.jpg);
+    background-size: cover;
+}
+    /* Tac tile */
+.tac {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-image: url(P.images/tac-tile.jpg);
+    background-size: cover;
+}
+   /* anti-static */
+.anti-static {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-image: url(P.images/anti-back.jpg);
+    background-size: cover;
+}
+   /* cool-roof */
+.cool-roof {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-image: url(P.images/cool-back.jpg);
+    background-size: cover;
+}
+   /* Living-f-tiles */
+.l-f-t {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-image: url(P.images/l-f-t.jpg);
+    background-size: cover;
+}
+   /* bed-f-tiles */
+.b-f-t {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-image: url(P.images/b-f-t.jpg);
+    background-size: cover;
+}
+   /* bed-w-tiles */
+.b-w-t {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-image: url(P.images/bed-back.jpg);
+    background-size: cover;
+}
+   /* c-w-tiles */
+.c-w-t {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-image: url(P.images/com-back.jpg);
+    background-size: cover;
+}
+   /* Floor Tiles */
+.floor-tiles {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation-name: floor-tiles;
+    animation-duration: 25s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+@keyframes floor-tiles {
+    0%{background-image: url(F.images/back-1.jpg);}
+    15%{background-image: url(F.images/back-2.jpeg);}
+    40%{background-image: url(F.images/back-3.jpeg);}
+    65%{background-image: url(F.images/back-4.jpeg);}
+    85%{background-image: url(F.images/back-5.jpeg);}
+    100%{background-image: url(F.images/back-6.jpeg);}
+}
+    /* kitchen-floor-tiles */
+.K-f-t {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(F.images/k-2.jpg);
+}
+  /* bath-floor-tiles */
+.bath-f-t {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(F.images/back-7.jpg);
+}
+  /* outdoor-floor-tiles */
+.o-f-t {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(F.images/o-1.jpg);
+}
+  /* Wall Tiles */
+.wall-tiles {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation-name: wall-tiles;
+    animation-duration: 25s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+@keyframes wall-tiles {
+    0%{background-image: url(w.images/back-1.jpg);}
+    15%{background-image: url(w.images/back-2.jpg);}
+    40%{background-image: url(w.images/back-3.jpeg);}
+    65%{background-image: url(w.images/back-4.jpeg);}
+    85%{background-image: url(w.images/back-5.jpeg);}
+    100%{background-image: url(w.images/back-6.jpeg);}
+}
+.wall-sec {
+    height: 50vh;
+    width: 100%;
+    background-image: url(P.images/wall-back.jpg);
+    align-content: center;
+    text-align: center;
+}
+.wall-sec h2 {
+    color: cornflowerblue;
+    font-size: 12vh;
+    font-weight: bolder;
+}
+.wall-sec p{
+    color: white;
+    font-weight: bold;
+}
+.floor-sec {
+    height: 50vh;
+    width: 100%;
+    background-image: url(P.images/floor-back.jpg);
+    align-content: center;
+    text-align: center;
+}
+.floor-sec h2 {
+    color: cornflowerblue;
+    font-size: 12vh;
+    font-weight: bolder;
+}
+.floor-sec p{
+    color: white;
+    font-weight: bold;
+}
+.special-sec {
+    height: 50vh;
+    width: 100%;
+    background-image: url(P.images/Special-1.jpg);
+    align-content: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+.special-sec h2 {
+    color: cornflowerblue;
+    font-size: 12vh;
+    font-weight: bolder;
+}
+.special-sec p{
+    color:white;
+    font-weight: bold;
+}
+.t-p {
+    padding: 2%;
+    gap: 5%;
+    display: flex;
+    justify-content: center;
+}
+.t-p p {
+    color: rgb(66, 108, 187);
+    font-size: 3vh;
+    padding: 3%;
+    font-weight: bold;
+}
+.tiles {
+    gap: 20px;
+    text-align: center;
+}
+.tiles img {
+    border-radius: 3vh;
+    box-shadow: 0 4px 4px grey;
+    transition: 0.3s;
+    margin: 1%;
+}
+.tiles img:hover {
+    transform: scale(1.05);
+}
+.the-para {
+    height: 80vh;
+    width: 100%;
+    align-content: center;
+    text-align: center;
+    padding: 6%;
+    color: cornflowerblue;
+    background-size: cover;
+    background-image: url(P.images/o-1.png);
+}
+.the-para h2 {
+    font-size: 7vh;
+    font-weight: bolder;
+    padding-top: 3%;
+}
+.the-para p {
+    color: white;
+    font-weight: bold;
+    font-size: 3vh;
+    padding-top: 2%;
+}
+.div-1 {
+    text-align: center;
+}
+.div-1 img {
+    margin: 1%;
+    margin-top: 5%
+}
+    /* Bathroom-wall-tiles */
+.bath-w-t {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(w.images/b-1.jpg);
+}
+.b-w-sec {
+    height: 50vh;
+    width: 100%;
+    background-image: url(P.images/bath-back.jpg);
+    align-content: center;
+    text-align: center;
+}
+.b-w-sec h2 {
+    color: cornflowerblue;
+    font-size: 12vh;
+    font-weight: bolder;
+}
+.b-w-sec p{
+    color: white;
+    font-weight: bold;
+}
+    /* kitchen-wall-tiles */
+.k-w-t {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(w.images/k-1.jpg);
+}
+.k-w-sec {
+    height: 50vh;
+    width: 100%;
+    background-image: url(P.images/k-back.jpg);
+    align-content: center;
+    text-align: center;
+}
+.k-w-sec h2 {
+    color: cornflowerblue;
+    font-size: 12vh;
+    font-weight: bolder;
+}
+.k-w-sec p{
+    color: white;
+    font-weight: bold;
+}
+    /* outdoor-wall-tiles */
+.o-w-t {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(w.images/o-1.jpg);
+}
+.l-w {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(w.images/l-r-1.jpg);
+}
+.o-w-sec {
+    height: 50vh;
+    width: 100%;
+    background-image: url(P.images/o-back.jpg);
+    align-content: center;
+    text-align: center;
+}
+.o-w-sec h2 {
+    color: cornflowerblue;
+    font-size: 12vh;
+    font-weight: bolder;
+}
+.o-w-sec p{
+    color: white;
+    font-weight: bold;
+}
+    /* Bedroom */
+.Bed-sec {
+    height: 50vh;
+    width: 100%;
+    background-image: url(P.images/bed-back.jpg);
+    align-content: center;
+    text-align: center;
+}
+.Bed-sec h2 {
+    color: cornflowerblue;
+    font-size: 12vh;
+    font-weight: bolder;
+}
+.Bed-sec p{
+    color: white;
+    font-weight: bold;
+}
+    /* Living Room */
+.l-w {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(w.images/l-r-1.jpg);
+}
+.L-w-sec {
+    height: 50vh;
+    width: 100%;
+    background-image: url(P.images/Living-back.jpg);
+    align-content: center;
+    text-align: center;
+}
+.L-w-sec h2 {
+    color: cornflowerblue;
+    font-size: 12vh;
+    font-weight: bolder;
+}
+.L-w-sec p{
+    color: white;
+    font-weight: bold;
+}
+   /* Commercial-spaces */
+.com-w-sec {
+    height: 50vh;
+    width: 100%;
+    background-image: url(P.images/com-back.jpg);
+    align-content: center;
+    text-align: center;
+}
+.com-w-sec h2 {
+    color: cornflowerblue;
+    font-size: 12vh;
+    font-weight: bolder;
+}
+.com-w-sec p{
+    color: white;
+    font-weight: bold;
+}
+  /* Special Tiles */
+.special-tiles {
+    width: 100%;
+    height: 100vh;
+    align-content: flex-end;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation-name: special-tiles;
+    animation-duration: 25s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+@keyframes special-tiles {
+    0%{background-image: url(P.images/Special-1.jpg);}
+    15%{background-image: url(P.images/Special-2.jpg);}
+    40%{background-image: url(P.images/Special-3.jpg);}
+    65%{background-image: url(P.images/Special-4.jpg);}
+    85%{background-image: url(P.images/Special-5.jpg);}
+    100%{background-image: url(P.images/Special-6.jpg);}
+}
+  /* cool-roof */
+.cool-sec {
+    height: 50vh;
+    width: 100%;
+    background-image: url(P.images/cool-back.jpg);
+    align-content: center;
+    text-align: center;
+}
+.cool-sec h2 {
+    color: cornflowerblue;
+    font-size: 12vh;
+    font-weight: bolder;
+}
+.cool-sec p{
+    color: white;
+    font-weight: bold;
+}
+  /* anti-static */
+.anti-sec {
+    height: 50vh;
+    width: 100%;
+    background-image: url(P.images/anti-back.jpg);
+    align-content: center;
+    text-align: center;
+}
+.anti-sec h2 {
+    color: cornflowerblue;
+    font-size: 12vh;
+    font-weight: bolder;
+}
+.anti-sec p{
+    color: white;
+    font-weight: bold;
+}
+  /* Tac-tile */
+.tac-sec {
+    height: 50vh;
+    width: 100%;
+    background-image: url(P.images/tac-back.jpg);
+    align-content: center;
+    text-align: center;
+}
+.tac-sec h2 {
+    color: cornflowerblue;
+    font-size: 12vh;
+    font-weight: bolder;
+}
+.tac-sec p{
+    color: white;
+    font-weight: bold;
+}
+  /* Germ-free */
+.germ-sec {
+    height: 50vh;
+    width: 100%;
+    background-image: url(P.images/germ-back.jpg);
+    align-content: center;
+    text-align: center;
+}
+.germ-sec h2 {
+    color: cornflowerblue;
+    font-size: 12vh;
+    font-weight: bolder;
+}
+.germ-sec p{
+    color: white;
+    font-weight: bold;
+}
+ /* Breadcrumb */
+.breadcrumb-container {
+  padding: 12px 40px;
+  background-color: rgb(182, 203, 241);
+}
+.breadcrumb {
+  font-size: 13px;
+  display: flex;
+}
+.breadcrumb a {
+  text-decoration: none;
+  color: black;
+  transition: 0.3s;
+}
+.breadcrumb a:hover {
+  color: cornflowerblue;
+}
+.breadcrumb span {
+  margin: 0 8px;
+  color: grey;
+}
+.breadcrumb .active {
+  color: cornflowerblue;
+  font-weight: 700;
+}
+.Images {
+    height: 20vh;
+    justify-content: center;
+    display: flex;
+    gap: 2%;
+    width: 100%;
+    background-color: aliceblue;
+    overflow: hidden;
+    padding: 1%;
+}
+/* Cards */
+.carousel-frame {
+    display: flex;
+    padding: 2%;
+    background-color: white;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    position: relative;
+} 
+.card-box {
+    justify-content: center;
+    display: flex;
+    gap: 3%;
+    width: 100%;
+    overflow: hidden;
+    padding: 3%;
+}   
+.card {
+    width: 30%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    background: aliceblue;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding-bottom: 15px;
+    /* flex-shrink: 0; */
+    transition: 0.3s;
+}
+.card h2 {
+    color: cornflowerblue;
+    padding: 2%;
+    font-weight: bolder;
+}
+.card p {
+    color: gray;
+    padding: 2%;
+    font-weight: bolder;
+}
+.card li {
+    list-style: none;
+    color: rgb(83, 79, 79);
+}
+.card:hover { transform: scale(1.02); }
+.card img {
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+    /* border-radius: 12px 12px 0 0; */
+} 
+.btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.8);
+    color: #333;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+    font-size: 24px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.btn:hover { background: white; color: #000; }
+.left-btn { left: 20px; }
+.right-btn { right: 20px; }
+    /* Product-Detail */
+.p-d {
+    padding-top: 15vh;
+    padding-bottom: 15vh;
+}
+.p-d-1 {
+    display: flex;
+    justify-content: center;
+    gap: 2%;
+}
+.p-d-2 {
+    height: fit-content;
+    width: 40%;
+}
+.p-d-2 h2 {
+    margin-bottom: 8%;
+    color: cornflowerblue;
+    font-weight: bolder;
+    padding: 1%;
+    text-align: center;
+}
+.p-d-2 label {
+    font-weight: bold;
+    margin-left: 5%
+}
+.p-d-2 p {
+    font-weight: bold;
+    font-style: italic;
+    margin-left: 8%;
+    color: rgb(83, 79, 79);
+}
+.p-d-2 li {
+    list-style: circle;
+    margin-left: 8%;
+    /* font-weight: bold; */
+    font-style: italic;
+    padding: 1%;
+    color: rgb(83, 79, 79);
+}
+.p-d-3 {
+    background-color: aqua
+    ;
+}
+   /* About-us */
+.about-us {
+    height: 100vh;
+    width: 100%;
+    align-content: end;
+    background-image: url(images/about\ us.png);
+}
+.ab {
+    margin-top: 11%;
+    margin-bottom: 5%;
+    width: 40%;
+    height: 80vh;
+}
+.a-b {
+    width: 50%;
+}
+.ab-1 {
+    display: flex;
+    justify-content: center;
+    gap: 3%;
+}
+.ab-1 img {
+    height: 40vh;
+    width: 40%;
+    box-shadow: 0 4px 4px grey;
+    border-radius: 2vh;
+}
+.ab-2 {
+    width: 80%;
+    justify-self: center;
+    margin-top: 4%;
+}
+.ab-2 img {
+    height: 40vh;
+    width: 100%;
+    border-radius: 4vh;
+    box-shadow: 0 4px 4px grey;
+}
+.ab-sec {
+    width: 100%;
+    gap: 3%;
+    justify-content: center;
+    display: flex;
+}
+.ab-para {
+    margin-top: 5%;
+    margin-bottom: 5%;
+    height: fit-content;
+    text-align: center;
+    line-height: 2;
+    font-weight: bold;
+    width: 40%;
+}
+.ab-para h1 {
+    font-size: 8vh;
+    color: cornflowerblue;
+    font-weight: bolder;
+    margin: 5%;
+}
+.ab-para p {
+    color: rgb(95, 93, 93);
+}
+  /* Contact Us  */
+section{
+    background-color: white;
+}
+.header-content{
+    align-content: end;
+    height: 100vh;
+    width: 100%;
+    background-image: url(images/contact-1.jpg);
+    background-size: cover;
+    background-image: no-repeat;
+}
+.overlay{
+    margin-left: 6%;
+    align-content: center;
+    padding-top: 20%;
+    align-items: center;
+    width: 100%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.overlay h2{
+    font-weight: bolder;
+    font-size: 70px;
+}
+.overlay p{
+    font-size: 20px;
+    color: rgb(59, 55, 55);
+}
+.icon{
+    width: 150%;
+    align-self: center;
+    margin-right: 2%;
+    display: flex;
+    gap: 20%;
+}
+.phone {
+    text-align: center;
+}
+.e-mail {
+    text-align: center;
+}
+.whatsapp {
+    text-align: center;
+}
+.whatsapp a{
+    color: inherit;
+}
+.a{
+    display: inline-block;
+    background-color: cornflowerblue;
+    border-radius: 15px;
+    margin: 5%;
+    height: fit-content;
+    width: fit-content;
+    padding: 1%;
+    box-shadow: 0 4px 4px grey;
+    transition: 0.3s ease ;
+    overflow: hidden;
+}
+.a :hover {
+    transform: scale(1.01);
+}
+.b{
+    background-color: aliceblue;
+    border-radius: 15px;
+    /* width: 600px; */
+    /* height: 500px; */
+    padding: 1%;
+    gap: 30px;
+}
+.c{
+    background-color: aliceblue;
+    border-radius: 15px;
+    /* height: 500px; */
+    padding: 3%;
+    line-height: 1.4;
+    gap: 30px;
+}
+.a-to{
+    display: flex;
+    gap: 30px;
+}
+.b {
+    line-height: 1.9;
+}
+.b h2{
+    text-align: center;
+    padding: 2%;
+    color: rgb(57, 93, 158);
+    font-size: 38px;
+    font-weight: bolder;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.b h3{
+    padding: 2%;
+    color: rgba(21, 62, 139, 0.479);
+    font-size: 15px;
+    font-style: italic;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.b span{
+    margin-left: 2%;
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(52, 95, 175);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.b p{
+    font-size: 17px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(52, 95, 175);
+    text-align: end;
+    margin-right: 3%;
+}
+.c h2{
+    text-align: center;
+    padding: 2%;
+    color: rgb(57, 93, 158);
+    font-size: 38px;
+    font-weight: bolder;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.c h3{
+    padding: 2%;
+    color: rgba(21, 62, 139, 0.479);
+    font-size: 15px;
+    font-style: italic;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.c input{
+    height: 50px;
+    width: 450px;
+    border-radius: 12px;
+    margin: 1%;
+    margin-left: 3%;
+    border: cornflowerblue;
+    padding: 3%;
+}
+.c #msg{
+    height: 110px;
+    width: 450px;
+    padding: 3%;
+    border: white;
+    margin:1%;
+    margin-left: 3%;
+    margin-top: 4%;
+    border-radius: 5px;
+}
+#submit {
+    height: 8%;
+    width: 60%;
+    text-decoration: none;
+    justify-content: flex-end;
+    font-weight: bolder;
+    text-align: center;
+    font-size: 20px;
+    transition: 0.3s;
+    color: cornflowerblue;
+    background-color: white;
+}
+#submit:hover{
+    color: white;
+    background-color: cornflowerblue;
+    transform: scale(1.05);
+}
